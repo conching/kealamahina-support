@@ -10,7 +10,7 @@ Ke Ala Mahina ("The Moon's Path") is committed to protecting your privacy. This 
 
 ## Information We Collect
 
-<div class="card">
+<div class="card" markdown="1">
 
 ### Location Data
 
@@ -21,7 +21,7 @@ Ke Ala Mahina ("The Moon's Path") is committed to protecting your privacy. This 
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 ### Notification Preferences
 

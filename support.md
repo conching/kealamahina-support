@@ -8,7 +8,7 @@ title: Support - Ke Ala Mahina
 
 ## General
 
-<div class="card">
+<div class="card" markdown="1">
 
 **What does "Ke Ala Mahina" mean?**
 
@@ -16,7 +16,7 @@ Ke Ala Mahina means "The Moon's Path" in Hawaiian. It refers to the moon's journ
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 **What is Kaulana Mahina?**
 
@@ -24,7 +24,7 @@ Kaulana Mahina is the traditional Hawaiian lunar calendar. It divides the lunar 
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 **Is this app culturally accurate?**
 
@@ -34,7 +34,7 @@ Yes. We've researched the Hawaiian lunar calendar extensively and present the tr
 
 ## Features
 
-<div class="card">
+<div class="card" markdown="1">
 
 **How accurate are the moonrise/moonset times?**
 
@@ -42,7 +42,7 @@ Moonrise and moonset times come from Apple's WeatherKit service and are accurate
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 **Why does the app need my location?**
 
@@ -50,7 +50,7 @@ Your location calculates accurate moonrise/moonset times and provides local weat
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 **How do I add the widget?**
 
@@ -64,7 +64,7 @@ Your location calculates accurate moonrise/moonset times and provides local weat
 
 ## Troubleshooting
 
-<div class="card">
+<div class="card" markdown="1">
 
 **Moon times show "--:--"**
 
@@ -75,7 +75,7 @@ This usually means data couldn't be fetched from WeatherKit. Try:
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 **Notifications aren't working**
 
@@ -86,7 +86,7 @@ This usually means data couldn't be fetched from WeatherKit. Try:
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 **The app shows the wrong date**
 

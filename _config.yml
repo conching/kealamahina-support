@@ -3,3 +3,5 @@ description: Support pages for the Ke Ala Mahina Hawaiian Moon Phase app
 url: "https://conching.github.io"
 baseurl: "/kealamahina-support"
 markdown: kramdown
+kramdown:
+  parse_block_html: true
