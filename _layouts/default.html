@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0f1523;
+      --bg-secondary: #1a2235;
+      --bg-card: #232d42;
+      --gold: #d4a84b;
+      --gold-light: #e8c876;
+      --text-primary: #ffffff;
+      --text-secondary: rgba(255, 255, 255, 0.7);
+      --text-muted: rgba(255, 255, 255, 0.5);
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Starfield background */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image:
+        radial-gradient(1px 1px at 20px 30px, rgba(255,255,255,0.3), transparent),
+        radial-gradient(1px 1px at 40px 70px, rgba(255,255,255,0.2), transparent),
+        radial-gradient(1px 1px at 50px 160px, rgba(255,255,255,0.3), transparent),
+        radial-gradient(1px 1px at 90px 40px, rgba(255,255,255,0.2), transparent),
+        radial-gradient(1px 1px at 130px 80px, rgba(255,255,255,0.3), transparent),
+        radial-gradient(1px 1px at 160px 120px, rgba(255,255,255,0.2), transparent),
+        radial-gradient(1.5px 1.5px at 200px 50px, rgba(255,255,255,0.4), transparent),
+        radial-gradient(1px 1px at 250px 180px, rgba(255,255,255,0.2), transparent),
+        radial-gradient(1px 1px at 300px 90px, rgba(255,255,255,0.3), transparent),
+        radial-gradient(1.5px 1.5px at 350px 150px, rgba(255,255,255,0.4), transparent),
+        radial-gradient(1px 1px at 400px 60px, rgba(255,255,255,0.2), transparent),
+        radial-gradient(1px 1px at 450px 200px, rgba(255,255,255,0.3), transparent),
+        radial-gradient(1px 1px at 500px 100px, rgba(255,255,255,0.2), transparent),
+        radial-gradient(1.5px 1.5px at 550px 170px, rgba(255,255,255,0.4), transparent),
+        radial-gradient(1px 1px at 600px 80px, rgba(255,255,255,0.3), transparent);
+      background-size: 650px 220px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 16px;
+      background: radial-gradient(circle at 30% 30%, #f5f0e1, #d4c9a8);
+      border-radius: 50%;
+      box-shadow: 0 0 40px rgba(212, 168, 75, 0.3);
+    }
+
+    .site-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 500;
+      color: var(--gold);
+      margin-bottom: 4px;
+      letter-spacing: 0.02em;
+    }
+
+    .site-subtitle {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      font-weight: 300;
+      letter-spacing: 0.05em;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    nav a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: all 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+      background: rgba(212, 168, 75, 0.1);
+    }
+
+    nav a.active {
+      color: var(--gold);
+      background: rgba(212, 168, 75, 0.15);
+    }
+
+    /* Main content */
+    main {
+      animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.25rem;
+      font-weight: 500;
+      color: var(--gold);
+      margin-bottom: 8px;
+      letter-spacing: 0.01em;
+    }
+
+    .page-subtitle {
+      color: var(--text-muted);
+      font-size: 0.875rem;
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      margin: 48px 0 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      margin: 32px 0 12px;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      font-weight: 300;
+    }
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 24px;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+    }
+
+    /* Lists */
+    ul, ol {
+      color: var(--text-secondary);
+      margin: 16px 0;
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-weight: 300;
+    }
+
+    li strong {
+      color: var(--text-primary);
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      font-size: 0.9rem;
+    }
+
+    th {
+      text-align: left;
+      padding: 12px 16px;
+      background: var(--bg-card);
+      color: var(--gold);
+      font-weight: 500;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Links */
+    a {
+      color: var(--gold);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--gold-light);
+    }
+
+    /* Horizontal rule */
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    /* FAQ styling */
+    .faq-item {
+      margin-bottom: 24px;
+    }
+
+    .faq-question {
+      color: var(--text-primary);
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .faq-answer {
+      color: var(--text-secondary);
+      font-weight: 300;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    footer p {
+      margin-bottom: 8px;
+    }
+
+    /* Contact card */
+    .contact-card {
+      background: linear-gradient(135deg, var(--bg-card) 0%, rgba(212, 168, 75, 0.1) 100%);
+      border: 1px solid rgba(212, 168, 75, 0.2);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      margin: 32px 0;
+    }
+
+    .contact-card h3 {
+      margin-top: 0;
+      color: var(--gold);
+    }
+
+    .email-link {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--bg-primary) !important;
+      padding: 12px 28px;
+      border-radius: 24px;
+      font-weight: 500;
+      margin-top: 16px;
+      transition: all 0.2s ease;
+    }
+
+    .email-link:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 16px 60px;
+      }
+
+      h1 {
+        font-size: 1.75rem;
+      }
+
+      h2 {
+        font-size: 1.25rem;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      nav a {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo"></div>
+      <div class="site-title">Ke Ala Mahina</div>
+      <div class="site-subtitle">The Moon's Path</div>
+      <nav>
+        <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a>
+        <a href="{{ '/support' | relative_url }}" {% if page.url == '/support' or page.url == '/support.html' %}class="active"{% endif %}>Support</a>
+        <a href="{{ '/privacy' | relative_url }}" {% if page.url == '/privacy' or page.url == '/privacy.html' %}class="active"{% endif %}>Privacy</a>
+      </nav>
+    </header>
+
+    <main>
+      {{ content }}
+    </main>
+
+    <footer>
+      <p>Ke Ala Mahina &middot; Version 1.0</p>
+      <p>&copy; 2026 Chase Conching</p>
+    </footer>
+  </div>
+</body>
+</html>

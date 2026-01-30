@@ -1,3 +1,5 @@
 title: Ke Ala Mahina
 description: Support pages for the Ke Ala Mahina Hawaiian Moon Phase app
-theme: minima
+url: "https://conching.github.io"
+baseurl: "/kealamahina-support"
+markdown: kramdown

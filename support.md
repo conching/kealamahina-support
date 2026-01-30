@@ -3,116 +3,116 @@ layout: default
 title: Support - Ke Ala Mahina
 ---
 
-# Ke Ala Mahina - Support
+<h1>Support</h1>
+<p class="page-subtitle">Frequently asked questions and troubleshooting</p>
 
-## Frequently Asked Questions
+## General
 
-### General
+<div class="card">
 
 **What does "Ke Ala Mahina" mean?**
 
-Ke Ala Mahina means "The Moon's Path" in Hawaiian. It refers to the journey of the moon through its monthly cycle.
+Ke Ala Mahina means "The Moon's Path" in Hawaiian. It refers to the moon's journey through its monthly cycle.
+
+</div>
+
+<div class="card">
 
 **What is Kaulana Mahina?**
 
-Kaulana Mahina is the traditional Hawaiian lunar calendar. It divides the lunar month into 30 named phases, each with its own significance for activities like fishing, farming, and spiritual practices.
+Kaulana Mahina is the traditional Hawaiian lunar calendar. It divides the lunar month into 30 named phases, each with significance for fishing, farming, and spiritual practices.
+
+</div>
+
+<div class="card">
 
 **Is this app culturally accurate?**
 
-Yes, we've researched the Hawaiian lunar calendar extensively and present the traditional 30 moon phase names with their authentic meanings. The app is designed to educate and honor Hawaiian cultural traditions.
+Yes. We've researched the Hawaiian lunar calendar extensively and present the traditional 30 moon phase names with their authentic meanings. The app honors Hawaiian cultural traditions.
 
----
+</div>
 
-### Features
+## Features
+
+<div class="card">
 
 **How accurate are the moonrise/moonset times?**
 
-Moonrise and moonset times are provided by Apple's WeatherKit service and are accurate for your specific location. Make sure to allow location access for the most accurate times.
+Moonrise and moonset times come from Apple's WeatherKit service and are accurate for your specific location. Enable location access for the best results.
+
+</div>
+
+<div class="card">
 
 **Why does the app need my location?**
 
-Your location is used to calculate accurate moonrise and moonset times for where you are, and to provide local weather conditions for moon viewing. We don't store or share your location data.
+Your location calculates accurate moonrise/moonset times and provides local weather conditions for moon viewing. We don't store or share your location data.
 
-**How do I add the widget to my home screen?**
+</div>
+
+<div class="card">
+
+**How do I add the widget?**
 
 1. Long-press on your home screen until apps jiggle
-2. Tap the "+" button in the top corner
+2. Tap the **+** button in the top corner
 3. Search for "Ke Ala Mahina"
 4. Choose your preferred widget size
-5. Tap "Add Widget"
+5. Tap **Add Widget**
 
-**Can I set notifications for specific moon phases?**
+</div>
 
-Currently, the app offers daily notifications that tell you the current Hawaiian moon phase. You can choose what time you'd like to receive them in Settings.
+## Troubleshooting
 
----
-
-### Troubleshooting
+<div class="card">
 
 **Moon times show "--:--"**
 
-This usually means the app couldn't fetch data from WeatherKit. Try:
+This usually means data couldn't be fetched from WeatherKit. Try:
 - Check your internet connection
-- Make sure location services are enabled for the app
-- Wait a moment and the app will retry automatically
+- Enable location services for the app
+- Wait a moment — the app retries automatically
+
+</div>
+
+<div class="card">
 
 **Notifications aren't working**
 
-1. Go to Settings > Notifications > Ke Ala Mahina
+1. Go to **Settings → Notifications → Ke Ala Mahina**
 2. Make sure notifications are allowed
-3. In the app, go to Settings and verify notifications are enabled
-4. Check that you've set a notification time
+3. In the app, verify notifications are enabled in Settings
+4. Confirm you've set a notification time
 
-**The app is showing the wrong date**
+</div>
 
-Swipe left or right to navigate between dates, or tap the calendar icon to jump to a specific date. Tap "Today" to return to the current date.
+<div class="card">
 
----
+**The app shows the wrong date**
 
-### Moon Viewing Conditions
+Swipe left or right to navigate dates, or tap the calendar icon to jump to a specific date. Tap **Today** to return to the current date.
 
-**What do the viewing conditions mean?**
+</div>
+
+## Moon Viewing Conditions
 
 | Rating | Description |
 |--------|-------------|
-| **Excellent** | Clear skies, perfect for moon viewing |
-| **Good** | Mostly clear, good visibility expected |
-| **Fair** | Partly cloudy, moon may be obscured at times |
-| **Poor** | Mostly cloudy, limited viewing opportunities |
-| **Very Poor** | Overcast, moon unlikely to be visible |
+| **Excellent** | Clear skies — perfect for moon viewing |
+| **Good** | Mostly clear — good visibility expected |
+| **Fair** | Partly cloudy — moon may be obscured at times |
+| **Poor** | Mostly cloudy — limited viewing |
+| **Very Poor** | Overcast — moon unlikely to be visible |
+
+<div class="contact-card">
+  <h3>Still need help?</h3>
+  <p>We typically respond within 48 hours. Please include your device model and iOS version.</p>
+  <a href="mailto:kealamahina.app@gmail.com" class="email-link">Email Support</a>
+</div>
 
 ---
 
-### Contact Us
-
-**Have a question not answered here?**
-
-Email us at: **[kealamahina.app@gmail.com](mailto:kealamahina.app@gmail.com)**
-
-We typically respond within 48 hours.
-
-**Found a bug or have a feature request?**
-
-We'd love to hear from you! Please email us with:
-- Your device model
-- iOS version
-- Description of the issue or suggestion
-
----
-
-### About
-
-Ke Ala Mahina was created to share the beauty of the Hawaiian lunar calendar with the world. We hope it helps you connect with the moon and appreciate this rich cultural tradition.
-
-**Mahalo for your support!**
-
----
-
-**Version:** 1.0
-**Requires:** iOS 17.0 or later
-**Developer:** Chase Conching
-**Copyright:** © 2026 Chase Conching
-
----
-
-[← Back to Home](/)
+<p style="text-align: center; color: var(--text-muted);">
+  <strong>Mahalo for your support!</strong><br>
+  Ke Ala Mahina was created to share the beauty of the Hawaiian lunar calendar with the world.
+</p>

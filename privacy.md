@@ -3,65 +3,69 @@ layout: default
 title: Privacy Policy - Ke Ala Mahina
 ---
 
-# Privacy Policy for Ke Ala Mahina
+<h1>Privacy Policy</h1>
+<p class="page-subtitle">Last Updated: January 30, 2026</p>
 
-**Last Updated: January 30, 2026**
-
-## Introduction
-
-Ke Ala Mahina ("The Moon's Path") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.
+Ke Ala Mahina ("The Moon's Path") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your information.
 
 ## Information We Collect
 
+<div class="card">
+
 ### Location Data
-- **What we collect:** Your device's approximate location (city-level accuracy)
-- **Why we collect it:** To provide accurate moonrise and moonset times for your location, and to display local weather conditions for moon viewing
-- **How it's used:** Location data is sent to Apple's WeatherKit service to retrieve weather and astronomical data specific to your area
-- **Storage:** We do not store your location data. It is only used in real-time to fetch relevant information
+
+- **What:** Your device's approximate location (city-level)
+- **Why:** To provide accurate moonrise/moonset times and local viewing conditions
+- **How:** Sent to Apple's WeatherKit to retrieve astronomical data for your area
+- **Storage:** We do not store your location — it's only used in real-time
+
+</div>
+
+<div class="card">
 
 ### Notification Preferences
-- **What we collect:** Your notification preferences (enabled/disabled, preferred time)
-- **Why we collect it:** To send you daily moon phase notifications at your preferred time
+
+- **What:** Your notification settings (enabled/disabled, preferred time)
+- **Why:** To send daily moon phase notifications at your chosen time
 - **Storage:** Stored locally on your device only
+
+</div>
 
 ## Third-Party Services
 
 ### Apple WeatherKit
+
 We use Apple's WeatherKit service to provide:
 - Accurate moonrise and moonset times
-- Current weather conditions for moon viewing quality assessment
+- Current weather conditions for moon viewing assessment
 
-WeatherKit is operated by Apple Inc. and is subject to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+WeatherKit is operated by Apple Inc. and subject to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ## Data We Do NOT Collect
 
-- Personal identification information (name, email, phone number)
+- Personal identification (name, email, phone)
 - Usage analytics or tracking data
 - Advertising identifiers
-- Any data sold to third parties
+- **We never sell data to third parties**
 
 ## Data Storage
 
-All app preferences and settings are stored locally on your device. We do not maintain any external servers or databases that store your personal information.
+All preferences are stored **locally on your device**. We do not maintain external servers or databases with your personal information.
 
 ## Children's Privacy
 
-Our app does not knowingly collect any personal information from children under 13 years of age.
+Our app does not knowingly collect personal information from children under 13.
 
-## Changes to This Privacy Policy
+## Changes to This Policy
 
-We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this policy.
+We may update this policy periodically. Changes will be reflected in the "Last Updated" date above.
 
-## Contact Us
-
-If you have any questions about this Privacy Policy, please contact us at:
-
-**Email:** [kealamahina.app@gmail.com](mailto:kealamahina.app@gmail.com)
-
-## Your Consent
-
-By using Ke Ala Mahina, you consent to this Privacy Policy.
+<div class="contact-card">
+  <h3>Questions?</h3>
+  <p>If you have any questions about this Privacy Policy, please contact us.</p>
+  <a href="mailto:kealamahina.app@gmail.com" class="email-link">kealamahina.app@gmail.com</a>
+</div>
 
 ---
 
-[← Back to Home](/)
+By using Ke Ala Mahina, you consent to this Privacy Policy.
